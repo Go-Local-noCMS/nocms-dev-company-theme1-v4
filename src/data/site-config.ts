@@ -17,11 +17,27 @@ export interface SocialLink {
 
 export const navigationLinks: NavLink[] = [
   { label: "Home", href: "/" },
-  { label: "Locations", href: "/storage-locations" },
-  { label: "Sizes", href: "/size-guide" },
+  {
+    label: "Storage",
+    href: "/storage-locations",
+    children: [
+      { label: "Find a Location", href: "/storage-locations", description: "Browse all our facilities" },
+      { label: "Storage in Dallas", href: "/storage-dallas", description: "Dallas-area storage options" },
+      { label: "Storage in Texas", href: "/storage-texas", description: "All Texas locations" },
+      { label: "Size Guide", href: "/size-guide", description: "Find the right unit size" },
+    ],
+  },
   { label: "Reserve", href: "/reserve-online" },
+  {
+    label: "Resources",
+    href: "/blog",
+    children: [
+      { label: "Blog & Tips", href: "/blog", description: "Moving tips, organization guides" },
+      { label: "About Us", href: "/about", description: "Our story and mission" },
+      { label: "FAQ", href: "/faq", description: "Common questions answered" },
+    ],
+  },
   { label: "Contact", href: "/contact" },
-  { label: "Blog", href: "/blog" },
 ];
 
 export const footerColumns: FooterColumn[] = [
@@ -36,25 +52,27 @@ export const footerColumns: FooterColumn[] = [
     ],
   },
   {
+    title: "Locations",
+    links: [
+      { label: "Storage in Dallas", href: "/storage-dallas" },
+      { label: "Storage in Texas", href: "/storage-texas" },
+      { label: "All Locations", href: "/storage-locations" },
+    ],
+  },
+  {
     title: "Resources",
     links: [
-      { label: "Blog", href: "/blog" },
-      { label: "Search", href: "/search" },
+      { label: "Blog & Tips", href: "/blog" },
+      { label: "Size Guide", href: "/size-guide" },
       { label: "FAQ", href: "/faq" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "About", href: "/about" },
+      { label: "About Us", href: "/about" },
       { label: "Contact", href: "/contact" },
-    ],
-  },
-  {
-    title: "Get in Touch",
-    links: [
-      { label: "Contact Us", href: "/contact" },
-      { label: "Reserve Now", href: "/reserve-online" },
+      { label: "Careers", href: "/careers" },
     ],
   },
 ];

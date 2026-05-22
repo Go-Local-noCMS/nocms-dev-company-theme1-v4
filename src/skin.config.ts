@@ -21,12 +21,12 @@ export interface SkinConfig {
 }
 
 const skinConfig: SkinConfig = {
-  brandName: "Acme Storage",
+  brandName: "Theme1 v4 Inc",
   tagline: "Climate-controlled, secure self-storage built for the way you actually store.",
   heroVariant: "search",
-  primaryFacilitySlug: "acme-uptown-dallas",
+  primaryFacilitySlug: "theme1-uptown-dallas",
   contactPhone: "(214) 555-0181",
-  contactEmail: "hello@acmestorage.com",
+  contactEmail: "hello@theme1storage.com",
   primaryAddress: {
     line1: "2300 N Field St",
     city: "Dallas",
